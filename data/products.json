@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T22:18:42.820Z",
+  "updatedAt": "2026-12-20T22:19:50.409Z",
   "store": {
     "name": "H Cafe",
     "tagline": "قهوة على مزاجك وحلويات تكمّل اليوم — اختار طلبك وابعته لنا على واتساب.",
@@ -11,7 +11,7 @@
     "phone": "",
     "address": "",
     "hours": "",
-    "mapUrl": "",
+    "mapUrl": "https://www.google.com/maps/place/%D8%A7%D8%AA%D8%B4+%D9%83%D8%A7%D9%81%D9%8A%D9%87%E2%80%AD/@30.9716022,31.8770345,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9cd0019496a41:0x807ee4602ed288a!8m2!3d30.9716022!4d31.8748458!16s%2Fg%2F11nr7tz6r7?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     "instagram": "",
     "facebook": "",
     "deliveryFee": 0,
