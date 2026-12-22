@@ -50,5 +50,5 @@ window.MENU_CONFIG = {
      واسم الريبو الجديد بعد ما تعمل الريبو، وإلا الإدارة هتشتغل
      بالبيانات المحفوظة عندك بس.
      ========================================================== */
-  liveDataUrl: 'https://USERNAME.github.io/HCAFE/data/products.json'
+  liveDataUrl: 'https://abdelwahed2.github.io/hacfe-menu/data/products.json'
 };
