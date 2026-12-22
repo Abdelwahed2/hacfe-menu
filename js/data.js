@@ -162,7 +162,7 @@
      بيتقرا كاحتياطي لو الصفحة مفتوحة من مكان مش شايف ملف المشروع
      (مثلاً صفحة الإدارة مفتوحة من مجلد على الموبايل). كده الإدارة
      مش هتفتح على بيانات تجريبية والموقع شغال. */
-  var LIVE_DATA_URL = CFG.liveDataUrl || 'https://abdelwahed2.github.io/sasa-cafe-menu/data/products.json';
+  var LIVE_DATA_URL = CFG.liveDataUrl || 'https://abdelwahed2.github.io/hacfe-menu/data/products.json';
   function fetchLive() {
     /* لسه محطّاش لينك الموقع الحقيقي؟ مفيش احتياطي عن بعد */
     if (!LIVE_DATA_URL || LIVE_DATA_URL.indexOf('USERNAME') >= 0 || LIVE_DATA_URL.indexOf('HCAFE') >= 0) return Promise.resolve(null);
